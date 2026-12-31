@@ -1,1 +1,1 @@
-# lmc-mini-challenges
+# LMC Mini Challenges
