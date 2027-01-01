@@ -7,8 +7,6 @@
         STA result
         BRP pos
         BRA neg
-        OUT
-        OUT
 pos     LDA num1
         OUT
         BRA end
